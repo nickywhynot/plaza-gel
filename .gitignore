@@ -1,0 +1,4 @@
+research/
+outputs/
+__pycache__/
+*.log
